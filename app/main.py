@@ -1,1 +1,1 @@
-print("App v2.0 - Dev")
+print("App v2.0")
